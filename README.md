@@ -6,3 +6,5 @@ Sincronizzazione di tag (eZTags) tra siteaccess
 
 Possibilità di schedulare l'importazione automatica di nuovi contenuti da un repository
 su un tag (Tematica) specifico.
+
+**Official status:** Officially Approved for Exponential 6.
