@@ -1,7 +1,7 @@
 {
-    "name": "informaticatrentina/itobjectsync",
-    "version": "1.3.2",
-    "description": "Informatica Trentina - ITObjectSync",
+    "name": "se7enxweb/itobjectsync",
+    "version": "1.3.3",
+    "description": "Synchronizes content classes and eZTags tags between Exponential siteaccesses.",
     "type": "exponential-extension",
     "authors": [        
         {
